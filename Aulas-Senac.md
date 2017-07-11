@@ -23,6 +23,10 @@
 
 [Todos os Slides e apontamentos das aulas](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/slides)
 
+**Atividades**
+
+[UC 1 - Atividade 01 - trello](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/atividades)
+
 **Para saber mais**
 
 * [O sistema Kanban de produção](http://www.blogdaqualidade.com.br/o-sistema-kanban-de-producao/)
