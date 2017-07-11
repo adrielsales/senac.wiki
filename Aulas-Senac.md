@@ -17,8 +17,8 @@
 
 **Códigos:**
 
-* [aula01](https://github.com/adrielsales/senac/blob/master/programadorWeb2017/html01.zip) 
+* [Códigos das aulas](https://github.com/adrielsales/senac/blob/master/programadorWeb2017/html01.zip) 
 
 **Slides**
 
-[01 - Programador Web - Apresentação](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/slides)
+[Todos os Slides e apontamentos das aulas](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/slides)
