@@ -1,0 +1,24 @@
+# Programadores Web - Senac
+(Links e conteúdos importantes)
+
+### UC 1: Desenvolver aplicações web (108 horas)
+
+**Ferramentas de trabalho:**
+
+* http://trello.com  
+* https://www.draw.io
+* https://atom.io 
+* https://www.google.com.br/chrome
+
+**Vídeos:**
+
+* Atom e alguns plugins importantes: https://www.youtube.com/watch?v=ue9iWGrYrtc&t=126s
+* Trello - como funciona: https://www.youtube.com/watch?v=Ror1w5__GMA&t=351s
+
+**Códigos:**
+
+* [aula01](https://github.com/adrielsales/senac/blob/master/programadorWeb2017/html01.zip) 
+
+**Slides**
+
+[01 - Programador Web - Apresentação](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/slides)
