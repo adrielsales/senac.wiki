@@ -22,3 +22,7 @@
 **Slides**
 
 [Todos os Slides e apontamentos das aulas](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/slides)
+
+**Para saber mais**
+
+* [O sistema Kanban de produção](http://www.blogdaqualidade.com.br/o-sistema-kanban-de-producao/)
