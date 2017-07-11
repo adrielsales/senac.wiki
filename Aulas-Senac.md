@@ -33,3 +33,4 @@
 * [THE EVOLUTION OF COMMUNICATION](https://sci10sectionm.wordpress.com/2013/12/08/the-evolution-of-communication-effects-on-the-world-of-science/ )
 * [Primeira página Web da história](http://info.cern.ch/hypertext/WWW/TheProject.html)
 * [O que é um Content Management System - CMS](https://www.portaleducacao.com.br/conteudo/artigos/informatica/o-que-e-um-cms/56059)
+* [Timeline of Computer History](http://www.computerhistory.org/timeline/computers/)
