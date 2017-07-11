@@ -1,1 +1,1 @@
-Welcome to the senac wiki!
+Bem vindos a wiki Progamador Web!
