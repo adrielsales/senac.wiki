@@ -25,7 +25,7 @@
 
 **Atividades**
 
-* [UC 1 - Atividade 01 - trello](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/atividades)
+* [UC 1 - Atividades](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/atividades)
 
 **Para saber mais**
 
