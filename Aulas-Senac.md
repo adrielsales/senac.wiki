@@ -34,3 +34,4 @@
 * [Primeira página Web da história](http://info.cern.ch/hypertext/WWW/TheProject.html)
 * [O que é um Content Management System - CMS](https://www.portaleducacao.com.br/conteudo/artigos/informatica/o-que-e-um-cms/56059)
 * [Timeline of Computer History](http://www.computerhistory.org/timeline/computers/)
+* [Lista de elementos do HTML5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5/HTML5_element_list)
