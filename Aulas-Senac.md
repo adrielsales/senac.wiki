@@ -36,3 +36,4 @@
 * [Timeline of Computer History](http://www.computerhistory.org/timeline/computers/)
 * [Lista de elementos do HTML5](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5/HTML5_element_list)
 * [w3schools.com](https://www.w3schools.com/)
+* [CSS: Você deveria usar box-sizing: border-box em todas as suas páginas](http://sergiolopes.org/css-box-sizing-border-box/)
