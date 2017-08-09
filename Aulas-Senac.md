@@ -29,7 +29,7 @@
 
 **Free Books**
 
-* [Bons Livros gratuítos para estudo](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/free-books)
+* [Livros gratuitos para estudo](https://github.com/adrielsales/senac/tree/master/programadorWeb2017/free-books)
 
 **Para saber mais**
 
